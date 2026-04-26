@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-bookmarks",
+  "version": "0.1.0",
+  "description": "Save and recall named context bookmarks across Claude Code sessions. /bookmark save name, /bookmark load name, /bookmark list.",
+  "author": { "name": "Gregory" },
+  "license": "MIT",
+  "commands": [
+    "commands/bookmark-save.md",
+    "commands/bookmark-load.md",
+    "commands/bookmark-list.md",
+    "commands/bookmark-delete.md"
+  ]
+}
